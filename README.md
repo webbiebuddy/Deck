@@ -127,7 +127,7 @@ deck_oled_mobile/
 
 Copyright (c) 2026 webbiebuddy . All Rights Reserved.
 
-This software and its documentation are proprietary to [Your Name or Username]. 
+This software and its documentation are proprietary to webbiebuddy. 
 
 No part of this software, including the source code, binaries, or assets, 
 may be copied, modified, distributed, sublicensed, or used in any 
